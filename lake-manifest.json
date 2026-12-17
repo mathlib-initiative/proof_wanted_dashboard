@@ -15,7 +15,7 @@
    "type": "git",
    "subDir": null,
    "scope": "leanprover-community",
-   "rev": "3a6829b47bf9917af6eb1aa75895553fb788e90c",
+   "rev": "dc77a618d284e20f317ba3d3af7068794ebe13e6",
    "name": "mathlib",
    "manifestFile": "lake-manifest.json",
    "inputRev": "master",
